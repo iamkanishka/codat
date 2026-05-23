@@ -2,7 +2,7 @@ defmodule Codat.MixProject do
   use Mix.Project
 
   @version "1.0.0"
-  @source_url "https://github.com/your-org/codat"
+  @source_url "https://github.com/iamkanishka/codat.git"
 
   def project do
     [
