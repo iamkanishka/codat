@@ -85,7 +85,7 @@ defmodule Codat.MixProject do
       main: "readme",
       source_url: @source_url,
       source_ref: "v#{@version}",
-      extras: ["README.md", "CHANGELOG.md", "LiCENSE"],
+      extras: ["README.md", "CHANGELOG.md", "LICENSE"],
       groups_for_modules: [
         Core: [Codat, Codat.Client, Codat.Config, Codat.Error, Codat.Telemetry],
         Utilities: [Codat.QueryBuilder, Codat.Pagination],
