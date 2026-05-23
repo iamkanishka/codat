@@ -73,18 +73,18 @@ export CODAT_API_KEY="your-api-key"
 
 All config options:
 
-| Option                  | Type            | Default                       | Description                              |
-|-------------------------|-----------------|-------------------------------|------------------------------------------|
-| `api_key`               | `string`        | `nil`                         | Your Codat API key                       |
-| `base_url`              | `string`        | `"https://api.codat.io"`      | API base URL                             |
-| `http_timeout`          | `ms`            | `30_000`                      | Response timeout                         |
-| `http_connect_timeout`  | `ms`            | `5_000`                       | TCP connect timeout                      |
-| `max_retries`           | `integer`       | `3`                           | Max retry attempts for transient errors  |
-| `retry_base_delay`      | `ms`            | `500`                         | Base delay for exponential backoff       |
-| `retry_max_delay`       | `ms`            | `10_000`                      | Cap on backoff delay                     |
-| `rate_limit_retry_delay`| `ms`            | `60_000`                      | Wait time on 429 before retrying         |
-| `pool_size`             | `integer`       | `10`                          | Finch connection pool size               |
-| `pool_count`            | `integer`       | `1`                           | Number of Finch connection pools         |
+| Option                   | Type      | Default                  | Description                             |
+| ------------------------ | --------- | ------------------------ | --------------------------------------- |
+| `api_key`                | `string`  | `nil`                    | Your Codat API key                      |
+| `base_url`               | `string`  | `"https://api.codat.io"` | API base URL                            |
+| `http_timeout`           | `ms`      | `30_000`                 | Response timeout                        |
+| `http_connect_timeout`   | `ms`      | `5_000`                  | TCP connect timeout                     |
+| `max_retries`            | `integer` | `3`                      | Max retry attempts for transient errors |
+| `retry_base_delay`       | `ms`      | `500`                    | Base delay for exponential backoff      |
+| `retry_max_delay`        | `ms`      | `10_000`                 | Cap on backoff delay                    |
+| `rate_limit_retry_delay` | `ms`      | `60_000`                 | Wait time on 429 before retrying        |
+| `pool_size`              | `integer` | `10`                     | Finch connection pool size              |
+| `pool_count`             | `integer` | `1`                      | Number of Finch connection pools        |
 
 ---
 
